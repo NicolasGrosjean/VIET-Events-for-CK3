@@ -1,6 +1,6 @@
-[img]https://i.imgur.com/9bnGsJD.jpg[/img]
+[img]https://i.imgur.com/rPaDd2l.jpg[/img]
 
-[h1]Traduction Française de VIET Events v1.20.0 "Li Qingzhao" (Sortie 1 octobre 2026, Compatible avec CK3 v1.20.X)[/h1]
+[h1]Traduction Française de VIET Events v1.21.0 "Vie" (Sortie 17 novembre 2026, Compatible avec CK3 v1.21.X)[/h1]
 
 [h1]Dans le launcher la traduction doit être mise en DESSOUS de VIET Events[/h1]
 
@@ -28,7 +28,7 @@ N'hésitez pas à utiliser le travail de cybrxkhan dans vos mods - tout ce qu'il
 [img]http://i.imgur.com/EyXurbK.jpg[/img]
 
 [LIST]
-[*]Plus de [B][U]1285[/U] nouveaux événements de saveur[/B] à expérimenter
+[*]Plus de [B][U]1288[/U] nouveaux événements de saveur[/B] à expérimenter
 [*]Explorez de nouvelles décisions, artefacts, interactions entre personnages, activités et bien d'autres choses.
 [*]Règle de jeu permettant de désactiver les événements les plus stupides pour ceux qui ne les aiment pas, avec trois niveaux au choix : Équilibré (par défaut), Sérieux (restreint) et Tous les événements (complet)
 [*][B]Compatible avec presque tout[/B] puisqu'il ne touche aucun fichier du jeu de base - même avec les mods de conversion totale, vous pouvez via les règles du jeu désactiver les événements qui font référence à des choses spécifiques à notre monde médiéval qui n'auraient pas de sens dans d'autres périodes ou univers (comme les mods de conversion de fantasy/science-fiction)
@@ -41,19 +41,13 @@ Allez voir [url=https://cybrxkhansmods.godaddysites.com/faq]la FAQ sur le site d
 
 [img]http://i.imgur.com/RQ5QZTF.jpg[/img]
 
-[h1]Version 1.20.0 "Li Qingzhao"[/h1]
+[h1]Version 1.21.0 "Vie"[/h1]
 
-[I]En voyant arriver un invité, elle se sent timide ;
-Ses bas glissent, elle tente de s'enfuir.
-Sa barrette tombe ;
-Elle ne s'arrête jamais,
-Si ce n'est pour jeter un regard en arrière.
-Elle s'appuie contre la porte,
-Faisant semblant de humer une fois de plus les fleurs de mume.
-– Li Qingzhao (1084 – 1155), considérée comme une des plus grande poétesse chinoise[/I]
+[I]En un clin d'œil, tantôt au milieu des nuages, tantôt dans la brume,
+une centaine de magnifiques paysages se dévoilent.
+– Matsuo Bashō (1644 – 1694), poète japonnais[/I]
 
-
-Nouveaux événements ajoutés dans cette version : [B]10[/B]
+Nouveaux événements ajoutés dans cette version : [B]3[/B]
 
 La liste des modifications étant trop volumineuse pour être listée ici, veuillez consulter les notes de modification ici : https://steamcommunity.com/sharedfiles/filedetails/changelog/2227658180
 
